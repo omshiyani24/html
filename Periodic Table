@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table 6</title>
+</head>
+<body><center>
+    <table border="5" height="500" width="800">
+
+        <tr align="center" bgcolor="#ff9999">
+            <td>H</td>
+            <td colspan="16" bgcolor="white"></td>
+            <td>He</td>
+        </tr>
+        <tr align="center">
+            <td bgcolor="#ff9999">Li</td>
+            <td bgcolor="#ff9999">Be</td>
+            <td colspan="10"></td>
+            <td bgcolor="#ffffb3">B</td>
+            <td bgcolor="#ffffb3">C</td>
+            <td bgcolor="#ffffb3">N</td>
+            <td bgcolor="#ffffb3">O</td>
+            <td bgcolor="#ffffb3">F</td>
+            <td bgcolor="#ffffb3">Ne</td>
+        </tr>
+        <tr align="center">
+            <td bgcolor="#ff9999">Na</td>
+            <td bgcolor="#ff9999">Mg</td>
+            <td colspan="10"></td>
+            <td bgcolor="#ffffb3">Al</td>
+            <td bgcolor="#ffffb3">Si</td>
+            <td bgcolor="#ffffb3">P</td>
+            <td bgcolor="#ffffb3">S</td>
+            <td bgcolor="#ffffb3">Cl</td>
+            <td bgcolor="#ffffb3">Ar</td>
+        </tr><tr align="center">
+        <td bgcolor="#ff9999">K</td>
+        <td bgcolor="#ff9999">Ca</td>
+        <td bgcolor="#ccebff">Sc</td>
+        <td bgcolor="#ccebff">Ti</td>
+        <td bgcolor="#ccebff">V</td>
+        <td bgcolor="#ccebff">Cr</td>
+        <td bgcolor="#ccebff">Mn</td>
+        <td bgcolor="#ccebff">Fe</td>
+        <td bgcolor="#ccebff">Co</td>
+        <td bgcolor="#ccebff">Ni</td>
+        <td bgcolor="#ccebff">Cu</td>
+        <td bgcolor="#ccebff">Zn</td>
+        <td bgcolor="#ffffb3">Ga</td>
+        <td bgcolor="#ffffb3">Ge</td>
+        <td bgcolor="#ffffb3">As</td>
+        <td bgcolor="#ffffb3">Se</td>
+        <td bgcolor="#ffffb3">Br</td>
+        <td bgcolor="#ffffb3">Kr</td>
+    </tr>
+            <tr align="center">
+                <td bgcolor="#ff9999">Rb</td>
+                <td bgcolor="#ff9999">Sr</td>
+                <td bgcolor="#ccebff">Y</td>
+                <td bgcolor="#ccebff">Zr</td>
+                <td bgcolor="#ccebff">Nb</td>
+                <td bgcolor="#ccebff">Mo</td>
+                <td bgcolor="#ccebff">Tc</td>
+                <td bgcolor="#ccebff">Ru</td>
+                <td bgcolor="#ccebff">Rh</td>
+                <td bgcolor="#ccebff">Pd</td>
+                <td bgcolor="#ccebff">Ag</td>
+                <td bgcolor="#ccebff">Cd</td>
+                <td bgcolor="#ffffb3">In</td>
+                <td bgcolor="#ffffb3">Sn</td>
+                <td bgcolor="#ffffb3">Sb</td>
+                <td bgcolor="#ffffb3">Te</td>
+                <td bgcolor="#ffffb3">I</td>
+                <td bgcolor="#ffffb3">Xe</td>
+            </tr>
+            <tr align="center">
+                <td bgcolor="#ff9999">Cs</td>
+                <td bgcolor="#ff9999">Ba</td>
+                <td bgcolor="#ccebff">Lu</td>
+                <td bgcolor="#ccebff">Hf</td>
+                <td bgcolor="#ccebff">Ta</td>
+                <td bgcolor="#ccebff">W</td>
+                <td bgcolor="#ccebff">Re</td>
+                <td bgcolor="#ccebff">Os</td>
+                <td bgcolor="#ccebff">Ir</td>
+                <td bgcolor="#ccebff">Pt</td>
+                <td bgcolor="#ccebff">Au</td>
+                <td bgcolor="#ccebff">Hg</td>
+                <td bgcolor="#ffffb3">Ti</td>
+                <td bgcolor="#ffffb3">Pb</td>
+                <td bgcolor="#ffffb3">Bi</td>
+                <td bgcolor="#ffffb3">Po</td>
+                <td bgcolor="#ffffb3">At</td>
+                <td bgcolor="#ffffb3">Rn</td>
+                
+            </tr>
+            <tr align="center">
+                <td bgcolor="#ff9999">Fr</td>
+                <td bgcolor="#ff9999">Ra</td>
+                <td bgcolor="#ccebff">Lr</td>
+                <td bgcolor="#ccebff">Rf</td>
+                <td bgcolor="#ccebff">Db</td>
+                <td bgcolor="#ccebff">Bh</td>
+                <td bgcolor="#ccebff">Hs</td>
+                <td bgcolor="#ccebff">Mt</td>
+                <td bgcolor="#ccebff">Ds</td>
+                <td bgcolor="#ccebff">Rg</td>
+                <td bgcolor="#ccebff">Cn</td>
+                <td bgcolor="#ccebff">Nh</td>
+                <td bgcolor="#ffffb3">Fl</td>
+                <td bgcolor="#ffffb3">Mc</td>
+                <td bgcolor="#ffffb3">Lv</td>
+                <td bgcolor="#ffffb3">Te</td>
+                <td bgcolor="#ffffb3">Ts</td>
+                <td bgcolor="#ffffb3">Og</td>
+            </tr>
+            <tr>
+                <td colspan="18"><font color="white">o</font></td>
+            </tr>
+            <tr align="center" bgcolor="#ccffcc">
+                <td colspan="2" bgcolor="white"></td>
+                <td>La</td>
+                <td>Ce</td>
+                <td>Pr</td>
+                <td>Nd</td>
+                <td>Pm</td>
+                <td>Sm</td>
+                <td>Eu</td>
+                <td>Gb</td>
+                <td>Tb</td>
+                <td>Dy</td>
+                <td>Ho</td>
+                <td>Er</td>
+                <td>Tm</td>
+                <td>yb</td>
+               
+
+            </tr>
+            <tr align="center" bgcolor="#ccffcc">
+                <td colspan="2" bgcolor="white"></td>
+                <td>Ac</td>
+                <td>Th</td>
+                <td>Pa</td>
+                <td>U</td>
+                <td>Np</td>
+                <td>Pu</td>
+                <td>Am</td>
+                <td>Cm</td>
+                <td>Bk</td>
+                <td>Cf</td>
+                <td>Es</td>
+                <td>Fm</td>
+                <td>Md</td>
+                <td>No</td>
+            
+               
+
+            </tr>
+            
+        
+        
+    
+    </table>
+    </center>
+</body>
+</html>
